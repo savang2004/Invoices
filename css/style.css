@@ -1,0 +1,26 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.calculator{
+    width: 400px;
+    height: 400px;
+    background-color: rgba(245, 245, 245, 0.424);
+    /* background-image: url(../image.png);
+    background-size: contain;
+    background-position: 100%; */
+    margin:50px auto;
+    border: 3px solid lightgreen;
+    border-radius: 10px;
+    text-align: center;
+    padding: 15px;
+}
+.calculator h4{
+    color: gray;
+    font-size: 20px;
+}
+.in{
+    width: 50px;
+    border: none;
+}
